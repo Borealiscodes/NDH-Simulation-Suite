@@ -18,7 +18,7 @@ In early exploratory research on bounded multi-agent stability, intuitive biolog
 
 ## 1. Introduction: The Heuristic Charm of the Geodesic Goat
 
-Before writing a single line of `Lean 4`, `Coq`, or zero-float `Q16.16` fixed-point code, researchers often reach for concrete ecological metaphors to test whether a stability idea holds together. On `16 August 2026` in Naaldwijk, South Holland, that intuition took the form of `goat_constitution_v2_1`—a structured JSON profile designed for `NDH-SIMULATION-SUITE` that modeled a herd of $5$ to $50$ goats (`guardian_fraction: 0.2`, `scout_fraction: 0.2`, `general_fraction: 0.6`) navigating `resource_scarcity`, `predator_signal`, and `environment_shift` while debating constitutional amendments (`min_per_simulation: 0`, `max_per_simulation: 5`).
+Before writing a single line of `Lean 4`, `Coq`, or zero-float `Q16.16` fixed-point code, researchers often reach for concrete ecological metaphors to test whether a stability idea holds together. On `16 August 2026` in Dublin Ireland, that intuition took the form of `goat_constitution_v2_1`—a structured JSON profile designed for `NDH-SIMULATION-SUITE` that modeled a herd of $5$ to $50$ goats (`guardian_fraction: 0.2`, `scout_fraction: 0.2`, `general_fraction: 0.6`) navigating `resource_scarcity`, `predator_signal`, and `environment_shift` while debating constitutional amendments (`min_per_simulation: 0`, `max_per_simulation: 5`).
 
 Viewed through the lens of later work in `epistemic-verification-harness`, `Spectral-Labyrinth-Engine`, and `ndh-kin-bridge`, treating a goat herd as a geodesic sensor is surprisingly sound folk-geometry—right up until one inspects the fine print of the JSON schema.
 
